@@ -1,0 +1,8 @@
+node_modules/
+cdk.out/
+*.js.map
+.env
+.env.*
+
+# Guion del instructor: privado, no se versiona
+guion/
