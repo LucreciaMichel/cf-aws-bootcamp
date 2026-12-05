@@ -5,6 +5,7 @@ export const handler = async (): Promise<APIGatewayProxyResultV2> => {
     ok: true,
     service: process.env.SERVICE ?? "studynotes",
     class: Number(process.env.CLASS_NUMBER ?? 3),
+    region: process.env.AWS_REGION ?? "unknown",
     time: new Date().toISOString(),
   };
 
